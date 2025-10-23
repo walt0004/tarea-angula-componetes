@@ -1,0 +1,30 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.carga-vistas{
+    border: 2px solid #b5b3b3;
+    border-radius: 5px;
+    padding: 0.5rem;
+    background-color: beige;
+}
+
+.navegacion{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(248, 190, 114);
+    padding: 1rem;
+}
+.navegacion ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    font-weight: bold;
+    gap: 5rem;
+}
+.navegacion a{
+    text-decoration: none;
+    color: black;
+}
+.navegacion :hover{
+    color: blue;
+}

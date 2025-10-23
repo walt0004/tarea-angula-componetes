@@ -1,0 +1,27 @@
+<h1>Tecnologias en internet</h1>
+<h3>Interpolacion</h3>
+<h2>{{ titulo() }}</h2>
+<br>
+<h3>Property binding</h3>
+<input [value]="titulo()" />
+<br>
+<h3>Event binding</h3>
+<button (click)="cambiarTitulo()">Cambiar Titulo</button>
+<br>
+<h3>Two binding</h3>
+<input [(ngModel)]="tituloValor" />
+<br>
+<h3>Componentes</h3>
+
+<nav class="navegacion">
+    <ul>
+        <li><a>Inicio</a></li>
+        <li><a routerLink="/ver-persona">Persona</a></li>
+        <li><a routerLink="/ver-agenda">Agenda</a></li>
+        <li><a routerLink="/ver-estudiante">Estudiante</a></li>
+        <li><a routerLink="/ver-notas">Notas</a></li>
+    </ul>
+</nav>
+<div class="carga-vistas">
+    <router-outlet></router-outlet>
+</div>
